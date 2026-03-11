@@ -608,7 +608,7 @@ Steve
 - [Kannan Ramaswamy](https://github.com/lkannan)
 - [KavindiD](https://github.com/KavindiD)
 - [Kavish Pal Singh](https://github.com/23f2005144)
-Rongxin Zhang
+- Rongxin Zhang
 - [Rio](https://github.com/PhoNoodles)
 - [Kavoshnik](https://github.com/kavoshnik)
 - [Kavya Vadla](https://github.com/kvadla06)
